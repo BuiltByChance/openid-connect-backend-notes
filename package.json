@@ -1,0 +1,26 @@
+{
+  "name": "openid-connect-backend-notes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "面向后端开发者的 OpenID Connect 中文复习笔记和本地实验",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "lab:discovery": "node labs/discovery.mjs",
+    "lab:code": "node labs/code-flow.mjs",
+    "lab:id-token": "node labs/id-token.mjs",
+    "lab:userinfo": "node labs/userinfo.mjs",
+    "lab:lifecycle": "node labs/lifecycle.mjs",
+    "lab:reauth": "node labs/reauth.mjs",
+    "lab:api": "node labs/resource-api.mjs",
+    "test": "node labs/discovery.mjs && node labs/code-flow.mjs && node labs/code-flow.mjs --deny && node labs/id-token.mjs && node labs/userinfo.mjs && node labs/lifecycle.mjs && node labs/reauth.mjs && node labs/resource-api.mjs"
+  },
+  "dependencies": {
+    "jose": "6.2.19",
+    "oidc-provider": "9.16.0",
+    "openid-client": "6.9.1",
+    "tough-cookie": "6.1.0"
+  }
+}
